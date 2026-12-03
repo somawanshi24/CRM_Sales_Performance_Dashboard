@@ -130,9 +130,4 @@ Sales and marketing leadership has limited visibility into:
 - Loss rate (57.23%) is higher than win rate (42.77%).
 - Won revenue is concentrated in a few accounts.
 
-## 14. Sign-off
 
-| Role | Name | Date |
-|------|------|------|
-| Business Analyst | Neha Somawanshi | |
-| Business Owner | | |

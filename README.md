@@ -137,8 +137,8 @@ CRM-Sales-Performance-Dashboard/
 
 ## Documentation
 
-- **BRD (Business Requirements Document):** business problem, objectives, scope, stakeholders and KPIs: [`docs/BRD.md`](docs/BRD.md)
-- **FRD (Functional Requirements Document):** dashboard functionality, filters, charts and navigation: [`docs/FRD.md`](docs/FRD.md)
+- **BRD (Business Requirements Document):** business problem, objectives, scope, stakeholders and KPIs: [`BRD.md`](BRD.md)
+- **FRD (Functional Requirements Document):** dashboard functionality, filters, charts and navigation: [`FRD.md`](FRD.md)
 
 ---
 
